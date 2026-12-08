@@ -144,7 +144,10 @@ body.wall-scene .room.nowall .plate{left:var(--edge)}
 body.wall-scene .room::before,body.wall-scene .room::after{display:none}
 body.wall-scene .wall{padding-left:calc(var(--vis-l) + 14px);padding-right:calc(var(--vis-r) + 14px)}
 body.wall-scene .plate{left:calc(var(--vis-l) + 14px)}
-body.wall-scene .profile-room .wall{
+/* プロフィールの部屋は、左右の広い余白をつけません。
+   つけると中身が画面より広くなって、カードが右にずれてしまいます */
+body.wall-scene .profile-room .wall,
+body.wall-scene .profile-room.cover .wall{
   padding-left:16px;padding-right:16px;transform:none}
 /* 絵の壁のときは、下のナビに床の色を敷けないので、ボタン自身を浮かせます */
 body.wall-scene #nav{background:none}
