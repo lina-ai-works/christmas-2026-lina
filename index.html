@@ -549,7 +549,7 @@ const CONFIG = {
   /* 部屋の両端に置く飾り */
   side: { left:"", right:"", height:62, offset:0 },
   /* プロフィールの部屋だけ別の壁にするとき。空なら最後の部屋と同じ壁です */
-  profileWall: "wall03.png",
+  profileWall: "wall03.jpg",
   profileWallSp: "",
   profileDark: false,
   /* ④で決めた色が暗い色のときは true にします */
@@ -557,14 +557,39 @@ const CONFIG = {
 };
 
 const ROOMS = [
-  { name:"Rouge Noël", jp:"― 深紅の聖夜 ―", color:"", wall:"wall01.png", wallSp:"wall01-sp.png", dark:true, works:[
-      { file:"art01.jpg", title:"Crimson Christmas", caption:"" },
+  { name:"Rouge Noël", jp:"― 深紅の聖夜 ―", color:"", wall:"wall01.jpg", wallSp:"wall01-sp.jpg", dark:true, works:[
+      { file:"art01.jpg", title:"Crimson Christmas", caption:"", glow:{ mode:"always", list:[
+      { x:34.5, y:12.0, size:9, power:115, tone:"rose", motion:"breathe", speed:5.2 },
+      { x:59.5, y:66.7, size:6, power:110, tone:"rose", motion:"flicker", speed:3.4 },
+      { x:49.0, y:75.4, size:5, power:100, tone:"warm", motion:"flicker", speed:4.1 },
+      { x:24.4, y:75.3, size:5, power:95, tone:"rose", motion:"flicker", speed:3.0 },
+      { x:30.6, y:56.3, size:6, power:105, tone:"ember", motion:"flicker", speed:4.6 },
+      { x:7.6, y:62.7, size:5, power:95, tone:"rose", motion:"flicker", speed:3.6 },
+      { x:34.1, y:70.4, size:5, power:100, tone:"rose", motion:"flicker", speed:5.0 },
+      { x:51.2, y:56.9, size:5, power:95, tone:"warm", motion:"flicker", speed:3.2 },
+      { x:35.7, y:45.1, size:6, power:105, tone:"rose", motion:"flicker", speed:4.3 },
+      { x:47.8, y:64.6, size:5, power:95, tone:"ember", motion:"flicker", speed:3.8 },
+      { x:41.6, y:31.7, size:7, power:100, tone:"rose", motion:"flicker", speed:4.8 }
+    ] } },
       { file:"art02.jpg", title:"Little Christmas Gift", caption:"" },
       { file:"art03.jpg", title:"Angel's Blessing", caption:"" },
       { file:"art04.jpg", title:"Enchanted Rouge", caption:"" }
   ]},
-  { name:"Ocean Noël", jp:"― 蒼海の聖夜 ―", color:"", wall:"wall02.png", wallSp:"wall02-sp.png", dark:true, works:[
-      { file:"art05.jpg", title:"Light of the Ocean", caption:"" },
+  { name:"Ocean Noël", jp:"― 蒼海の聖夜 ―", color:"", wall:"wall02.jpg", wallSp:"wall02-sp.jpg", dark:true, works:[
+      { file:"art05.jpg", title:"Light of the Ocean", caption:"", glow:{ mode:"always", list:[
+      { x:52.0, y:7.5, size:11, power:80, tone:"cool", motion:"breathe", speed:7.0 },
+      { x:62.5, y:30.5, size:7, power:75, tone:"cool", motion:"breathe", speed:6.2 },
+      { x:49.4, y:73.9, size:6, power:95, tone:"warm", motion:"breathe", speed:5.4 },
+      { x:35.0, y:81.6, size:6, power:92, tone:"warm", motion:"breathe", speed:6.1 },
+      { x:57.7, y:82.5, size:5, power:85, tone:"window", motion:"flicker", speed:4.2 },
+      { x:24.8, y:74.1, size:6, power:90, tone:"warm", motion:"breathe", speed:5.8 },
+      { x:39.3, y:52.1, size:5, power:88, tone:"warm", motion:"flicker", speed:4.6 },
+      { x:41.9, y:44.4, size:5, power:82, tone:"window", motion:"breathe", speed:6.6 },
+      { x:46.4, y:80.4, size:5, power:86, tone:"warm", motion:"breathe", speed:5.0 },
+      { x:46.4, y:64.8, size:6, power:92, tone:"warm", motion:"breathe", speed:5.6 },
+      { x:70.1, y:78.1, size:5, power:80, tone:"warm", motion:"flicker", speed:4.4 },
+      { x:65.1, y:68.8, size:5, power:82, tone:"window", motion:"breathe", speed:6.3 }
+    ] } },
       { file:"art06.jpg", title:"Coral Reindeer", caption:"" },
       { file:"art07.jpg", title:"Santa of the Deep", caption:"" },
       { file:"art08.jpg", title:"Silent Blue Waltz", caption:"" }
@@ -927,7 +952,7 @@ const pwall = document.createElement('div');
 pwall.className = 'wall';
 pwall.innerHTML =
   '<div class="card">' +
-    '<img src="profile.png" alt="" onerror="this.remove()" ' +
+    '<img src="profile.jpg" alt="" onerror="this.remove()" ' +
       'style="width:clamp(86px,22vw,112px);aspect-ratio:1;border-radius:50%;' +
       'object-fit:cover;display:block;margin:0 auto 20px;background:#EFEFEC;' +
       'box-shadow:0 0 0 1px rgba(60,68,75,.12),0 6px 16px rgba(38,42,46,.18)">' +
